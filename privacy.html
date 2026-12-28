@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Política de Privacidade — rclone-cnbsp</title>
+  <style>
+    :root { --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --accent: #1e3a8a; --border: #e2e8f0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    main { max-width: 780px; margin: 40px auto; padding: 0 18px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 28px; box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06); }
+    .badge { display: inline-block; font-size: 12px; font-weight: 600; color: var(--accent); background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 999px; padding: 3px 10px; margin-bottom: 12px; }
+    h1 { margin: 0 0 8px; font-size: 24px; }
+    .updated { font-size: 13px; color: #64748b; margin-bottom: 20px; }
+    h2 { margin: 22px 0 8px; font-size: 16px; color: var(--accent); }
+    p, li { color: var(--muted); font-size: 15px; }
+    ul { padding-left: 20px; }
+    .notice { background: #f1f5f9; border-left: 4px solid var(--accent); padding: 12px 16px; border-radius: 6px; font-size: 14px; color: var(--text); margin: 16px 0; }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13px; color: #64748b; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  </style>
+</head>
+<body>
+  <main>
+    <article class="card">
+      <span class="badge">Política de Privacidade • Versão 2.2 (Escopo Técnico × Restrição Operacional)</span>
+      <h1>Política de Privacidade — rclone-cnbsp</h1>
+      <div class="updated">Última atualização: 28 de dezembro de 2026</div>
+
+      <h2>1. Escopo e Natureza do Aplicativo</h2>
+      <p>
+        O aplicativo <strong>rclone-cnbsp</strong> é uma integração técnica privada de uso individual, destinada
+        exclusivamente ao proprietário da conta Google autenticada para sincronização e transferência de arquivos
+        com o próprio Google Drive por meio do cliente de código aberto <strong>rclone</strong>. O aplicativo não é
+        oferecido comercialmente ao público em geral, não possui cadastro aberto e não permite acesso por terceiros.
+      </p>
+
+      <h2>2. Dados Acessados, Escopo OAuth e Limitação Técnica de Permissões</h2>
+      <ul>
+        <li><strong>Escopo técnico amplo no Google Drive:</strong> o cliente <code>rclone</code> utiliza o escopo <code>https://www.googleapis.com/auth/drive</code> (classificado pelo Google como escopo restrito), o qual <strong>permite tecnicamente acesso amplo de leitura, gravação e gerenciamento sobre toda a conta Google Drive autorizada</strong>, pois o modelo de permissões da API não limita esse escopo a uma única subpasta específica e o escopo mais restrito (<code>drive.file</code>) não permite sincronizar arquivos preexistentes criados localmente pelo titular.</li>
+        <li><strong>Restrição operacional distinta de limitação de permissão:</strong> embora a aplicação e os scripts configurados pelo titular restrinjam <em>operacionalmente</em> suas rotinas às pastas de sincronização designadas (sem operar sobre Gmail, Contatos, Agenda, Fotos ou pastas pessoais alheias), esclarece-se expressamente que <strong>tal restrição operacional decorre da configuração da aplicação e não equivale a uma limitação técnica efetiva das permissões concedidas pelo escopo OAuth</strong>.</li>
+        <li><strong>Credenciais e metadados técnicos:</strong> tokens OAuth 2.0 (<em>access token</em> e <em>refresh token</em>) emitidos pelo Google e metadados técnicos mínimos de sincronização (data/hora de execução, identificadores de integridade e registros anti-duplicidade).</li>
+      </ul>
+
+      <h2>3. Armazenamento Local e em Nuvem Privada</h2>
+      <p>
+        Os arquivos sincronizados, espelhos técnicos temporários e tokens OAuth são armazenados e processados
+        exclusivamente em ambientes controlados pelo proprietário da conta, compreendendo:
+      </p>
+      <ul>
+        <li>Equipamento local privado do titular;</li>
+        <li>Infraestrutura privada em nuvem contratada pelo próprio titular no <strong>Google Cloud Platform</strong> (máquina virtual Linux isolada com acesso restrito via túnel IAP e armazenamento privado de objetos com prevenção de acesso público e <em>soft-delete</em> desativado), utilizada para continuidade operacional e coordenação de sincronização;</li>
+        <li>A própria conta privada do <strong>Google Drive</strong> do titular.</li>
+      </ul>
+      <p>
+        Esta página informativa estática não coleta dados de visitantes, não utiliza cookies de rastreamento e não
+        armazena credenciais ou arquivos do usuário.
+      </p>
+
+      <h2>4. Finalidade, Compartilhamento e Tratamento por Terceiros (LGPD)</h2>
+      <p>
+        Em conformidade com a Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018), o tratamento
+        restringe-se estritamente à transferência, sincronização, organização e cópia de segurança dos arquivos
+        determinados pelo próprio titular.
+      </p>
+      <ul>
+        <li><strong>Ausência de comercialização ou divulgação:</strong> os dados acessados via APIs do Google não são vendidos, alugados, usados para publicidade ou divulgados a terceiros não autorizados.</li>
+        <li><strong>Provedores de infraestrutura estritamente necessários:</strong> o funcionamento técnico depende da infraestrutura de nuvem e das APIs operadas pela <strong>Google LLC</strong> (Google Drive e Google Cloud Platform), sujeitas aos termos de privacidade, segurança e salvaguardas de transferência internacional aplicáveis da Google. A hospedagem estática desta página informativa utiliza o serviço <strong>GitHub Pages</strong> (GitHub, Inc.), que não recebe, processa nem tem acesso a tokens OAuth ou arquivos do Google Drive.</li>
+      </ul>
+
+      <h2>5. Integrações com Inteligência Artificial e Google Limited Use</h2>
+      <div class="notice">
+        O uso e a eventual transferência para qualquer outro aplicativo de informações recebidas das APIs do Google
+        pelo aplicativo <strong>rclone-cnbsp</strong> observarão integralmente a
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+        incluindo os requisitos de <strong>Uso Limitado (Limited Use)</strong>.
+      </div>
+      <ul>
+        <li><strong>Proibição de treinamento de modelos generalizados:</strong> dados obtidos por meio das APIs do Google Workspace / Google Drive <strong>não são utilizados para desenvolver, aperfeiçoar ou treinar modelos generalizados de inteligência artificial ou aprendizado de máquina (AI/ML)</strong>.</li>
+        <li><strong>Delimitação de escopo:</strong> a integração OAuth <code>rclone-cnbsp</code> desempenha exclusivamente a função de transporte e sincronização de arquivos. Eventuais rotinas locais ou em nuvem privada operadas separadamente pelo titular para triagem ou resumo de documentos públicos por meio de APIs de IA operam sob configuração própria e independente do cliente de sincronização, respeitando as mesmas restrições de não utilização de dados do Google Drive para treinamento de modelos generalizados.</li>
+      </ul>
+
+      <h2>6. Prazos Efetivos de Retenção de Dados</h2>
+      <ul>
+        <li><strong>Tokens OAuth:</strong> mantidos nos ambientes privados do titular (computador local e máquina virtual privada com permissões restritas de arquivo <code>600</code>) apenas enquanto a autorização permanecer ativa.</li>
+        <li><strong>Arquivos no Google Drive:</strong> seguem os prazos de guarda e exclusão geridos diretamente pelo titular em sua conta Google.</li>
+        <li><strong>Caches temporários na nuvem privada:</strong> expurgados automaticamente após <strong>14 dias</strong>.</li>
+        <li><strong>Arquivos diários temporários no espelho da máquina virtual:</strong> expurgados automaticamente após <strong>30 dias</strong> (preservando-se apenas índices técnicos de deduplicação e arquivos acumulados enquanto a sincronização permanecer ativa); logs técnicos são truncados automaticamente às últimas 2.000 linhas quando ultrapassam 5 MB.</li>
+        <li><strong>Registros de coordenação no armazenamento privado em nuvem:</strong> objetos de teste são removidos automaticamente em <strong>1 dia</strong>; registros de idempotência e conclusão de janela são removidos automaticamente em <strong>30 dias</strong>; arquivos de estado/presença são sobrescritos no lugar (com <em>soft-delete</em> em 0 segundo, sem retenção residual após exclusão).</li>
+      </ul>
+
+      <h2>7. Exclusão e Revogação de Acesso</h2>
+      <ul>
+        <li><strong>Revogação imediata da API:</strong> o titular pode revogar o acesso do aplicativo a qualquer momento em <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a>, interrompendo imediatamente novas chamadas às APIs do Google.</li>
+        <li><strong>Exclusão de credenciais e cópias:</strong> basta remover o arquivo de configuração local/remoto do <code>rclone</code> e excluir os arquivos sincronizados ou espelhos nos ambientes privados (Google Drive, máquina virtual e armazenamento privado em nuvem).</li>
+        <li>Como esta página estática não mantém contas ou bancos de dados de visitantes, não há perfil externo a excluir neste site.</li>
+      </ul>
+
+      <h2>8. Canal de Contato</h2>
+      <p>
+        Para esclarecimentos relacionados a esta Política de Privacidade, segurança ou exercício de direitos
+        previstos na LGPD, o contato dedicado do responsável pelo aplicativo é:
+        <a href="mailto:privacidade-rclone-sync@googlegroups.com">privacidade-rclone-sync@googlegroups.com</a>.
+      </p>
+
+      <h2>9. Natureza Pública da Página Informativa e Limitações de <code>noindex</code></h2>
+      <p>
+        Embora esta página inclua a diretiva técnica <code>&lt;meta name="robots" content="noindex, nofollow"&gt;</code>
+        para solicitar que mecanismos de busca compatíveis não a indexem, tal diretiva <strong>não constitui controle
+        de acesso nem garantia de confidencialidade</strong>. Como páginas de Branding OAuth devem ser acessíveis via
+        HTTPS público para validação pelo Google, o conteúdo aqui publicado restringe-se exclusivamente a informações
+        gerais sobre privacidade, sem qualquer dado confidencial, institucional ou de terceiros.
+      </p>
+
+      <footer>
+        <a href="./index.html">← Voltar à Página Inicial</a>
+        <span>rclone-cnbsp • Política de Privacidade v2.2</span>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
